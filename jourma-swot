@@ -1,0 +1,67 @@
+index.html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jourma - SWOT Analizi</title>
+<style>
+  body {
+    background-color: #111;
+    color: #0f0;
+    font-family: "Courier New", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  table {
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 800px;
+    border: 2px solid #0f0;
+  }
+  th, td {
+    border: 1px solid #0f0;
+    padding: 12px;
+    text-align: left;
+  }
+  th {
+    background-color: #0f0;
+    color: #111;
+    text-transform: uppercase;
+  }
+  tr:nth-child(even) {
+    background-color: #222;
+  }
+</style>
+</head>
+<body>
+  <table>
+    <tr>
+      <th>Strengths</th>
+      <th>Weaknesses</th>
+    </tr>
+    <tr>
+      <td>Yüksek ürün kalitesi</td>
+      <td>Kısıtlı bütçe</td>
+    </tr>
+    <tr>
+      <td>Deneyimli tasarım ekibi</td>
+      <td>Sınırlı pazarlama ağı</td>
+    </tr>
+    <tr>
+      <th>Opportunities</th>
+      <th>Threats</th>
+    </tr>
+    <tr>
+      <td>Büyüyen IoT pazarı</td>
+      <td>Güçlü rakipler</td>
+    </tr>
+    <tr>
+      <td>Yeni teknolojik iş birlikleri</td>
+      <td>Ekonomik belirsizlik</td>
+    </tr>
+  </table>
+</body>
+</html>
